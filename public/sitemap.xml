@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://memcompany.com.br/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://memcompany.com.br/src/assets/images/hero_streetwear_campaign_1796407506205.jpg</image:loc>
+      <image:title>MeM Multimarcas - Moda Masculina em Itaipava, Itapemirim - ES</image:title>
+      <image:caption>Moda masculina multimarcas na MeM Multimarcas em Itaipava, Itapemirim - ES</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://memcompany.com.br/src/assets/images/look-casual-masculino-multimarcas.jpg</image:loc>
+      <image:title>Look Casual Masculino Multimarcas</image:title>
+      <image:caption>Camisas masculinas e looks multimarcas em Itaipava, Itapemirim - ES</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://memcompany.com.br/src/assets/images/tenis-masculinos-multimarcas-variados.jpg</image:loc>
+      <image:title>Tênis Masculinos Multimarcas</image:title>
+      <image:caption>Seleção variada de tênis masculinos na MeM Multimarcas em Itaipava</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://memcompany.com.br/src/assets/images/chinelos-kenner-reef-masculinos.jpg</image:loc>
+      <image:title>Chinelos Kenner e Reef em Itaipava</image:title>
+      <image:caption>Chinelos masculinos Kenner e Reef na MeM Multimarcas em Itaipava, Itapemirim - ES</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://memcompany.com.br/src/assets/images/perfumaria-masculina-importados.jpg</image:loc>
+      <image:title>Perfumaria Masculina MeM Multimarcas</image:title>
+      <image:caption>Perfumes masculinos selecionados na MeM Multimarcas em Itaipava</image:caption>
+    </image:image>
+  </url>
+</urlset>

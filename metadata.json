@@ -1,0 +1,8 @@
+{
+  "name": "MeM Multimarcas | Moda Streetwear em Itaipava, Itapemirim - ES",
+  "description": "Loja de roupas streetwear e multimarcas em Itaipava, Itapemirim - ES. Camisetas oversized, moletons, calças cargo, jaquetas e acessórios urbanos com atendimento presencial e via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

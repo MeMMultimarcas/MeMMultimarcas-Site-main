@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://memcompany.com.br/sitemap.xml

@@ -1,0 +1,348 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F6F6F4;
+    color: #111113;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    overflow-x: clip;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-brand-thin {
+  font-family: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 100;
+  letter-spacing: 0.03em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* =========================================================
+   Scroll Reveal System (GPU-only: transform + opacity)
+   Mobile-first: snappier duration & tighter travel on phones
+   ========================================================= */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 480ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal-fade {
+  transform: none;
+}
+
+.reveal-scale {
+  transform: scale(0.975) translate3d(0, 10px, 0);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  will-change: auto;
+}
+
+@media (min-width: 768px) {
+  .reveal {
+    transform: translate3d(0, 22px, 0);
+    transition:
+      opacity 640ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 640ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  .reveal-fade {
+    transform: none;
+  }
+
+  .reveal-scale {
+    transform: scale(0.97) translate3d(0, 16px, 0);
+  }
+}
+
+/* =========================================================
+   Above-the-fold Hero Entrance (Instant, zero IO delay)
+   ========================================================= */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-enter {
+  opacity: 0;
+  animation: hero-fade-up 560ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: var(--enter-delay, 0ms);
+}
+
+/* Subtle organic depth drift on hero campaign backdrop */
+@keyframes hero-depth-drift {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.045) translate3d(0, -6px, 0);
+  }
+}
+
+.hero-ken-burns {
+  animation: hero-depth-drift 22s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+/* =========================================================
+   Filter Grid & Modal & Drawer Transitions
+   ========================================================= */
+@keyframes card-filter-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-filter-in {
+  animation: card-filter-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes drawer-slide-down {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-drawer-in {
+  animation: drawer-slide-down 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes modal-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-panel-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-modal-backdrop {
+  animation: modal-backdrop-in 200ms ease-out both;
+}
+
+.animate-modal-panel {
+  animation: modal-panel-in 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* =========================================================
+   Microinteractions: Touch Press, CTA Sheen, Icon Glide
+   ========================================================= */
+.touch-press {
+  transition:
+    transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    box-shadow 200ms ease;
+}
+
+.touch-press:active {
+  transform: scale(0.975);
+}
+
+.cta-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.16) 50%,
+    transparent 75%
+  );
+  transform: translateX(-120%);
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .cta-sheen:hover::after {
+    transform: translateX(120%);
+  }
+}
+
+/* =========================================================
+   Continuous Brand & Floating Button Animations
+   ========================================================= */
+@keyframes kolmme-shake {
+  0%, 100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  15% {
+    transform: translateX(-2px) rotate(-1.2deg);
+  }
+  30% {
+    transform: translateX(2px) rotate(1.2deg);
+  }
+  45% {
+    transform: translateX(-1.5px) rotate(-0.8deg);
+  }
+  60% {
+    transform: translateX(1.5px) rotate(0.8deg);
+  }
+  75% {
+    transform: translateX(-0.8px) rotate(-0.4deg);
+  }
+}
+
+.animate-kolmme-shake {
+  animation: kolmme-shake 2.2s ease-in-out infinite;
+}
+
+@keyframes whatsapp-pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45), 0 8px 20px rgba(0, 0, 0, 0.28);
+  }
+  50% {
+    transform: scale(1.06);
+    box-shadow: 0 0 0 12px rgba(37, 211, 102, 0), 0 10px 24px rgba(37, 211, 102, 0.35);
+  }
+}
+
+.animate-whatsapp-pulse {
+  animation: whatsapp-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes whatsapp-btn-shake {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  15% {
+    transform: translate3d(-4px, 0, 0) rotate(-8deg);
+  }
+  30% {
+    transform: translate3d(4px, 0, 0) rotate(8deg);
+  }
+  45% {
+    transform: translate3d(-3px, 0, 0) rotate(-6deg);
+  }
+  60% {
+    transform: translate3d(3px, 0, 0) rotate(5deg);
+  }
+  75% {
+    transform: translate3d(-2px, 0, 0) rotate(-3deg);
+  }
+  90% {
+    transform: translate3d(1px, 0, 0) rotate(1deg);
+  }
+}
+
+.animate-whatsapp-shake {
+  animation: whatsapp-btn-shake 750ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes whatsapp-bubble-in {
+  from {
+    opacity: 0;
+    transform: translate3d(12px, 4px, 0) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-whatsapp-bubble {
+  animation: whatsapp-bubble-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* =========================================================
+   Accessibility: Respect Reduced Motion
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .hero-enter {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .hero-ken-burns,
+  .animate-kolmme-shake,
+  .animate-whatsapp-pulse {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
