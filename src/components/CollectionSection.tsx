@@ -72,13 +72,13 @@ export function CollectionSection({ onSelectProduct }: CollectionSectionProps) {
                 const postImgFailed = Boolean(failedImages[`insta-${post.id}`]);
 
                 return (
-                  <Reveal key={post.id} delay={idx * 65} className="flex">
+                  <Reveal key={post.id} delay={idx * 65} className="flex min-w-0">
                     <a
                       href={post.url}
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`Abrir post ${post.label} de ${STORE_INFO.instagramHandle} no Instagram em nova aba`}
-                      className="group flex flex-1 flex-col bg-[#18181B] border border-white/10 overflow-hidden transition-[transform,border-color,box-shadow] duration-250 ease-out hover:-translate-y-1 hover:border-white/25 hover:shadow-[0_14px_28px_-14px_rgba(0,0,0,0.65)] active:scale-[0.985] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                      className="group flex flex-1 min-w-0 flex-col bg-[#18181B] border border-white/10 overflow-hidden transition-[transform,border-color,box-shadow] duration-250 ease-out hover:-translate-y-1 hover:border-white/25 hover:shadow-[0_14px_28px_-14px_rgba(0,0,0,0.65)] active:scale-[0.985] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                     >
                       <div className="relative aspect-square w-full overflow-hidden bg-[#222226]">
                         {!postImgFailed ? (
@@ -185,16 +185,16 @@ export function CollectionSection({ onSelectProduct }: CollectionSectionProps) {
                 <Reveal
                   key={product.id}
                   delay={Math.min(index, 3) * 55}
-                  className="flex"
+                  className="flex min-w-0"
                 >
                   <article
                     style={{ animationDelay: `${Math.min(index, 5) * 35}ms` } as CSSProperties}
-                    className="animate-filter-in group flex flex-1 flex-col bg-white border border-[#E4E4DE] transition-[transform,box-shadow,border-color] duration-250 ease-out hover:-translate-y-1 hover:border-[#CFCFC8] hover:shadow-[0_14px_30px_-16px_rgba(17,17,19,0.22)] active:scale-[0.985]"
+                    className="animate-filter-in group flex flex-1 min-w-0 w-full flex-col bg-white border border-[#E4E4DE] transition-[transform,box-shadow,border-color] duration-250 ease-out hover:-translate-y-1 hover:border-[#CFCFC8] hover:shadow-[0_14px_30px_-16px_rgba(17,17,19,0.22)] active:scale-[0.985]"
                   >
                     <button
                       type="button"
                       onClick={() => onSelectProduct(product)}
-                      className="flex flex-1 flex-col text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#111113]"
+                      className="flex flex-1 min-w-0 w-full flex-col text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#111113]"
                     >
                       {/* Uniform 3:4 Editorial Portrait Container */}
                       <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#ECECE8]">
@@ -218,8 +218,8 @@ export function CollectionSection({ onSelectProduct }: CollectionSectionProps) {
                       </div>
 
                       {/* Uniform Card Metadata Hierarchy (Zero Pills) */}
-                      <div className="flex flex-1 flex-col justify-between p-5">
-                        <div>
+                      <div className="flex flex-1 min-w-0 w-full flex-col justify-between p-5">
+                        <div className="min-w-0">
                           <div className="flex items-center gap-1.5 text-xs font-medium text-[#52525B]">
                             <span>{product.category}</span>
                             <span aria-hidden="true">·</span>
@@ -237,8 +237,8 @@ export function CollectionSection({ onSelectProduct }: CollectionSectionProps) {
                           </p>
                         </div>
 
-                        <div className="mt-5 pt-4 border-t border-[#ECECE8] flex items-center justify-between gap-2">
-                          <span className="text-xs font-medium text-[#3F3F46] tabular-nums truncate">
+                        <div className="mt-5 pt-4 border-t border-[#ECECE8] flex min-w-0 items-center justify-between gap-2">
+                          <span className="min-w-0 flex-1 text-xs font-medium text-[#3F3F46] tabular-nums truncate">
                             {product.sizes.length > 2
                               ? `Opções: ${product.sizes.slice(0, 4).join(' / ')}`
                               : product.sizes.join(' / ')}

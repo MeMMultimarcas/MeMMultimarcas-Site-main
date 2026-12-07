@@ -15,10 +15,10 @@ export default function App() {
   const [selectedProduct, setSelectedProduct] = useState<ProductItem | null>(null);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F6F6F4] text-[#111113]">
+    <div className="min-h-screen w-full max-w-full overflow-x-clip flex flex-col bg-[#F6F6F4] text-[#111113]">
       <Navbar />
 
-      <main className="flex-1">
+      <main className="flex-1 w-full min-w-0">
         <HeroSection />
         <CollectionSection onSelectProduct={setSelectedProduct} />
         <AboutSection />

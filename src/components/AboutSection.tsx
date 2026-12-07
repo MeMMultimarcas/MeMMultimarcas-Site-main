@@ -32,7 +32,7 @@ export function AboutSection() {
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
           {/* Editorial Store Visual */}
-          <Reveal variant="scale" className="lg:col-span-6 flex">
+          <Reveal variant="scale" className="lg:col-span-6 flex min-w-0">
             <div className="group relative w-full min-h-[340px] lg:min-h-full overflow-hidden bg-[#ECECE8] border border-[#E4E4DE]">
               {!imgFailed ? (
                 <img

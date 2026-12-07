@@ -28,19 +28,19 @@ export function Navbar() {
           : 'border-white/10'
       }`}
     >
-      <div className="mx-auto flex h-full max-w-[1280px] items-center justify-between gap-8 px-5 sm:px-8">
+      <div className="mx-auto flex h-full max-w-[1280px] items-center justify-between gap-3 sm:gap-8 px-4 sm:px-8">
         {/* Zone 1: Store Monogram + Thin Multimarcas Wordmark */}
         <a
           href="#inicio"
           aria-label="MeM Multimarcas — Início"
-          className="group inline-flex items-center gap-2.5 text-white whitespace-nowrap shrink-0 touch-press hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          className="group inline-flex min-w-0 items-center gap-2 sm:gap-2.5 text-white whitespace-nowrap shrink-0 touch-press hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
         >
           <img
             src={ASSETS.logo}
             alt="Logo da MeM Multimarcas, loja de moda masculina em Itaipava, Itapemirim - ES"
-            className="h-7 w-auto object-contain shrink-0 transition-transform duration-300 group-hover:scale-[1.03]"
+            className="h-6 sm:h-7 w-auto object-contain shrink-0 transition-transform duration-300 group-hover:scale-[1.03]"
           />
-          <span className="font-brand-thin text-[26px] leading-none text-white">
+          <span className="font-brand-thin text-[22px] sm:text-[26px] leading-none text-white">
             Multimarcas
           </span>
         </a>

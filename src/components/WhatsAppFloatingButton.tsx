@@ -32,10 +32,10 @@ export function WhatsAppFloatingButton() {
   const isBubbleVisible = showBubble && !dismissed;
 
   return (
-    <div className="fixed bottom-5 right-5 z-40 flex items-center gap-3.5">
+    <div className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 flex max-w-[calc(100vw-2rem)] items-center gap-3">
       {/* Speech Bubble appearing after 12s */}
       {isBubbleVisible && (
-        <div className="animate-whatsapp-bubble relative max-w-[235px] sm:max-w-[260px]">
+        <div className="animate-whatsapp-bubble relative min-w-0 max-w-[220px] sm:max-w-[260px]">
           <a
             href={whatsappUrl}
             target="_blank"

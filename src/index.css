@@ -11,6 +11,8 @@
     font-family: var(--font-sans);
     background-color: #F6F6F4;
     color: #111113;
+    overflow-x: clip;
+    max-width: 100%;
     scrollbar-width: none;
     -ms-overflow-style: none;
     -webkit-tap-highlight-color: transparent;
@@ -20,6 +22,8 @@
     scrollbar-width: none;
     -ms-overflow-style: none;
     overflow-x: clip;
+    max-width: 100%;
+    width: 100%;
   }
 
   html::-webkit-scrollbar,

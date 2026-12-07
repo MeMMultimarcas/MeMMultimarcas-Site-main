@@ -22,8 +22,8 @@ export function LocationSection() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Structured Local SEO Details Card */}
-          <Reveal className="lg:col-span-5 flex">
-            <div className="w-full bg-white border border-[#E4E4DE] p-7 sm:p-9 flex flex-col justify-between transition-[box-shadow,border-color] duration-300 hover:border-[#D4D4CE] hover:shadow-[0_14px_30px_-18px_rgba(17,17,19,0.18)]">
+          <Reveal className="lg:col-span-5 flex min-w-0">
+            <div className="w-full min-w-0 bg-white border border-[#E4E4DE] p-6 sm:p-9 flex flex-col justify-between transition-[box-shadow,border-color] duration-300 hover:border-[#D4D4CE] hover:shadow-[0_14px_30px_-18px_rgba(17,17,19,0.18)]">
               <div className="space-y-6">
                 <div>
                   <h3 className="text-xs font-semibold text-[#52525B]">
@@ -113,8 +113,8 @@ export function LocationSection() {
           </Reveal>
 
           {/* Embedded Map of Av. Itapemirim, 429 - Itaipava, Itapemirim - ES */}
-          <Reveal delay={100} variant="scale" className="lg:col-span-7 flex">
-            <div className="flex w-full flex-col bg-white border border-[#E4E4DE] overflow-hidden min-h-[380px] lg:min-h-[520px]">
+          <Reveal delay={100} variant="scale" className="lg:col-span-7 flex min-w-0">
+            <div className="flex w-full min-w-0 flex-col bg-white border border-[#E4E4DE] overflow-hidden min-h-[380px] lg:min-h-[520px]">
               <iframe
                 title="Mapa de localização da MeM Multimarcas — Av. Itapemirim, 429 - Itaipava, Itapemirim - ES"
                 src={STORE_INFO.mapsEmbedUrl}
